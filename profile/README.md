@@ -1,3 +1,5 @@
+![Handles API: REST and MCP API for public social media data](https://raw.githubusercontent.com/handlesapi/.github/main/assets/readme-github.png)
+
 # Handles API
 
 Handles API is a REST and MCP API that returns public data from X (Twitter), Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn companies in one consistent JSON shape. One key, one response envelope, one error format, 113 endpoints, and a remote MCP server for AI assistants.
