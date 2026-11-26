@@ -20,8 +20,8 @@ curl https://api.handlesapi.com/v1/accounts/youtube/mrbeast \
 | Repository | What it is |
 | --- | --- |
 | [openapi](https://github.com/handlesapi/openapi) | The OpenAPI 3.1 specification for all 113 endpoints, with endpoint tables and import notes. |
-| [handlesapi-js](https://github.com/handlesapi/handlesapi-js) | Typed, dependency-free TypeScript client with retries, credit headers and pagination. |
-| [handlesapi-python](https://github.com/handlesapi/handlesapi-python) | Typed Python client with sync and async variants on httpx. |
+| [handlesapi-js](https://github.com/handlesapi/handlesapi-js) | Typed, dependency-free TypeScript client with retries, credit headers and pagination. `npm install handlesapi` |
+| [handlesapi-python](https://github.com/handlesapi/handlesapi-python) | Typed Python client with sync and async variants on httpx. `pip install handlesapi` |
 | [mcp](https://github.com/handlesapi/mcp) | Setup for Claude, Cursor, VS Code and Claude Code, and the tool list of the MCP server. |
 | [examples](https://github.com/handlesapi/examples) | Nine runnable examples in curl, Node.js and Python. |
 | [awesome-social-media-apis](https://github.com/handlesapi/awesome-social-media-apis) | A neutral, curated list of social media APIs, SDKs and tools. |
